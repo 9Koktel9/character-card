@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Карточка персонажа</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="card" class="warrior">
+    <h1 id="name">Громила</h1>
+    <button id="stats-btn" class="active">Характеристика</button>
+    <button id="items-btn">Инвентарь</button>
+    <div id="stats">
+      <p>Сила: 15</p>
+      <p>Ловкость: 8</p>
+      <p>Интеллект: 3</p>
+    </div>
+    <ul id="items" hidden>
+      <li>Меч</li>
+      <li>Щит</li>
+      <li>Зелье</li>
+    </ul>
+    <p>Опыт: <span id="xp">0</span></p>
+    <button id="complete">Выполнить задание</button>
+    <button id="notify">Оповещение квеста</button>
+    <select id="theme" aria-label="Класс персонажа">
+      <option value="warrior">Воин</option>
+      <option value="mage">Маг</option>
+      <option value="rogue">Разбойник</option>
+    </select>
+  </main>
+  <dialog id="quest" aria-label="Новый квест">
+    <p>🔔 Новый квест: Победи дракона!</p>
+    <button id="close">ОК</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
